@@ -1,0 +1,23 @@
+moonwatch
+Copyright 2026 moonwatch contributors
+
+This product includes software developed by Anthropic, PBC:
+the Telegram channel plugin for Claude Code (claude-plugins-official,
+external_plugins/telegram, plugin version 0.0.7), licensed under the
+Apache License, Version 2.0.
+
+plugin/server.orig.ts is that file unchanged.
+plugin/server.ts is a modified version of it. Changes, each tagged [live:<name>] in the source:
+  - live:flood        per-chat send pacing, waits out HTTP 429 and retries, writes a backoff note
+  - live:topics       forum topic (thread_id) support for inbound messages, replies and files
+  - live:threads      TELEGRAM_THREADS / TELEGRAM_THREADS_NOT to split topics between sessions
+  - live:choices      reply buttons (tap-to-answer) plus a "write my own" button
+  - live:bold-first   first line of plain-text replies sent bold
+  - live:stop         "Stop" button on the live progress message (writes a flag the hook reads)
+  - live:reply        passes the replied-to message and quote along with an inbound message
+  - live settings     TELEGRAM_LIVE_DIR, TELEGRAM_LIVE_LANG, TELEGRAM_BOLD_FIRST
+The full difference is in plugin/live.patch.
+
+Everything else (hooks/, tools/, install.py, docs/) is original work under the same license.
+"Claude" and "Telegram" are trademarks of their owners. This project is not affiliated with
+or endorsed by Anthropic or Telegram.

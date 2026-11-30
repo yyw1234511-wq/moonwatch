@@ -62,7 +62,7 @@ python install.py
 | `TELEGRAM_LIVE_DIR` | `~/.claude/channels/moonwatch` | 插件和钩子共用的文件夹（停止标记、状态） |
 | `TELEGRAM_BOLD_FIRST` | `bold` | `bold`、`bold_underline` 或 `off` |
 | `TELEGRAM_FLOOD_PER_MIN` | `14` | 每个聊天每分钟最多发送条数（Telegram 群组上限约 20） |
-| `TELEGRAM_THREADS` | | 只处理这些话题 ID，例如 `22,36`（`0` 为 General） |
+| `TELEGRAM_THREADS` | | 只处理这些话题 ID，例如 `22,12`（`0` 为 General） |
 | `TELEGRAM_THREADS_NOT` | | 处理除这些以外的所有话题 |
 | `TELEGRAM_LIVE_STOP_BUTTON` | `1` | `0` 隐藏 ⏹ 按钮 |
 | `TELEGRAM_LIVE_DISABLE` | | `1` 关闭钩子，例如用于后台会话 |

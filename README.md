@@ -62,7 +62,7 @@ Save `.env` with LF line endings. The plugin skips lines that end in CRLF (Windo
 | `TELEGRAM_LIVE_DIR` | `~/.claude/channels/moonwatch` | Folder shared by the plugin and the hook (stop flags, state) |
 | `TELEGRAM_BOLD_FIRST` | `bold` | `bold`, `bold_underline` or `off` |
 | `TELEGRAM_FLOOD_PER_MIN` | `14` | Max messages per chat per minute (Telegram's group limit is about 20) |
-| `TELEGRAM_THREADS` | | Only handle these topic ids, e.g. `22,36` (`0` is General) |
+| `TELEGRAM_THREADS` | | Only handle these topic ids, e.g. `22,12` (`0` is General) |
 | `TELEGRAM_THREADS_NOT` | | Handle every topic except these |
 | `TELEGRAM_LIVE_STOP_BUTTON` | `1` | `0` hides the ⏹ button |
 | `TELEGRAM_LIVE_DISABLE` | | `1` turns the hook off, e.g. for background sessions |

@@ -62,7 +62,7 @@ python install.py
 | `TELEGRAM_LIVE_DIR` | `~/.claude/channels/moonwatch` | 플러그인과 훅이 같이 쓰는 폴더(멈춤 표시, 상태) |
 | `TELEGRAM_BOLD_FIRST` | `bold` | `bold`, `bold_underline`(굵게+밑줄), `off` |
 | `TELEGRAM_FLOOD_PER_MIN` | `14` | 방 하나에 1분 동안 보낼 최대 수(텔레그램 그룹 한도는 20쯤) |
-| `TELEGRAM_THREADS` | | 이 토픽만 받기. 예: `22,36` (`0` 은 General) |
+| `TELEGRAM_THREADS` | | 이 토픽만 받기. 예: `22,12` (`0` 은 General) |
 | `TELEGRAM_THREADS_NOT` | | 이 토픽만 빼고 다 받기 |
 | `TELEGRAM_LIVE_STOP_BUTTON` | `1` | `0` 이면 ⏹ 단추를 숨겨요 |
 | `TELEGRAM_LIVE_DISABLE` | | `1` 이면 훅이 꺼져요. 뒤에서 도는 세션용 |

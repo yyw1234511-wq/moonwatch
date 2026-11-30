@@ -62,7 +62,7 @@ python install.py
 | `TELEGRAM_LIVE_DIR` | `~/.claude/channels/moonwatch` | プラグインとフックが共有するフォルダ（停止フラグ、状態） |
 | `TELEGRAM_BOLD_FIRST` | `bold` | `bold`、`bold_underline`、`off` |
 | `TELEGRAM_FLOOD_PER_MIN` | `14` | チャットごとの 1 分あたり最大送信数（Telegram のグループ上限は約 20） |
-| `TELEGRAM_THREADS` | | このトピック ID だけを扱う。例：`22,36`（`0` は General） |
+| `TELEGRAM_THREADS` | | このトピック ID だけを扱う。例：`22,12`（`0` は General） |
 | `TELEGRAM_THREADS_NOT` | | これ以外のトピックをすべて扱う |
 | `TELEGRAM_LIVE_STOP_BUTTON` | `1` | `0` で ⏹ ボタンを隠す |
 | `TELEGRAM_LIVE_DISABLE` | | `1` でフックを止める。バックグラウンドのセッション用 |

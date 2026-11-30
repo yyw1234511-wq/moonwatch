@@ -105,7 +105,7 @@ let botUsername = ''
 //   TELEGRAM_LIVE_LANG     en | ko   (button labels and toasts). default en
 //   TELEGRAM_BOLD_FIRST    bold | bold_underline | off   (first line of plain replies). default bold
 //   TELEGRAM_FLOOD_PER_MIN max sends per chat per minute. default 14 (Telegram's group cap is 20)
-//   TELEGRAM_THREADS       only handle these forum topics, e.g. 22,36 (0 = General)
+//   TELEGRAM_THREADS       only handle these forum topics, e.g. 22,12 (0 = General)
 //   TELEGRAM_THREADS_NOT   handle every topic except these
 // ---------------------------------------------------------------------------
 const LIVE_DIR = process.env.TELEGRAM_LIVE_DIR ?? join(homedir(), '.claude', 'channels', 'moonwatch')
@@ -1104,7 +1104,7 @@ async function handleInbound(
 
   // [live:topics] forum topic id (undefined outside topics / in General)
   const threadId = (ctx.message as { message_thread_id?: number } | undefined)?.message_thread_id
-  // [live:threads] TELEGRAM_THREADS=22,36 handles only those topics (0 = General).
+  // [live:threads] TELEGRAM_THREADS=22,12 handles only those topics (0 = General).
   //   TELEGRAM_THREADS_NOT=77 handles everything except those (new topics are picked up automatically).
   //   Telegram delivers each bot token's updates to one receiver, so to split topics run one bot per session.
   const onlyThreads = (process.env.TELEGRAM_THREADS ?? '').split(',').map(s => s.trim()).filter(Boolean)
